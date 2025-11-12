@@ -1,17 +1,22 @@
 # macOS
 .DS_Store
 
-# IDE
+# Android/Gradle
+.gradle/
+.local/
+local.properties
+**/build/
+.cxx/
+captures/
+*.iml
 .idea/
-.vscode/
+*.apk
+*.aab
+*.keystore
+*.jks
 
 # Logs
-logs/
 *.log
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
 
 # Env
-.env
-.env.*
+.env*
